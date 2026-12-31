@@ -11,6 +11,7 @@
 * UVA - DS 4002 - Data Science Project Course - Fa22, Sp23, Fa23, Fa24, Sp25, Fa25, Fa26
 * UVA - BME 6550 - A1 Data Science - J-Term 2021 (new course)
 * UVA - DS 6999 - Independent Study (Park) - Fa18
+* UVA DSI - DS 6011 / DS 6013 - MSDS Capstone Project Advisor - 2017–18 (3 teams; SIEDS 2018 papers: quiet agent detection, deep-learning fraud detection, reinforcement-learning fraud detection)
 * UVA - DS 6999 - Independent Study (Prasanth) - Sp18
 * UVA - DS 6501 - Data Wrangling in Python - Sp18
 * UVA - DS 6559 - Data Wrangling in Python - Fa15, Fa16
